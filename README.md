@@ -1,15 +1,24 @@
-# Golden Age Website
+# SYNTERIVA BIOSCIENCES — website preview
 
-Responsive static corporate information website.
+Bilingual corporate website preview (English / Simplified Chinese).
 
-## Pages
-- `/` — corporate overview
-- `/wholesale/` — institutional information
+## Preview
+- Root: language selector
+- `/en/`: English
+- `/zh/`: Chinese
 
-## GitHub Pages deployment
-1. Open Settings → Pages.
-2. Choose Deploy from a branch.
-3. Select `main` and `/(root)`, then Save.
-4. Wait for deployment to complete.
+## GitHub Pages
+1. Open repository Settings → Pages.
+2. Select Deploy from a branch.
+3. Choose `synteriva-preview` and `/ (root)`.
+4. Save and wait for the Pages build.
 
-This site is for general corporate information only. It is not an offer to supply medicines or therapeutic goods and does not provide medical advice. Verify all factual and regulatory statements before publication.
+## Before public launch
+- SYNTERIVA is a working brand name only. Complete professional trademark clearance and domain checks before commercial use.
+- Replace the placeholder contact address `business@synteriva.example` with an approved business mailbox.
+- Add verified factory photographs and approved company information.
+- Add only current, verifiable quality documents and certifications.
+- Review product, advertising, import and supply content for each target jurisdiction.
+- Do not claim regulatory approvals or certifications without documentary evidence.
+
+The site is a corporate-information and business-enquiry preview, not a product checkout or medical information service.
