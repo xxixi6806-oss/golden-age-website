@@ -30,3 +30,23 @@
  background-color:#dfe6ed; border:1px solid #cbd5df;
 }
 @media(max-width:600px){.cap-module .cap-gallery .cap-photo.real-photo{min-height:250px!important}}
+
+/* FINAL FIX: crop each tile from the 2-column x 4-row factory photo atlas */
+.cap-module .cap-gallery .cap-photo.real-photo{
+  display:block!important;
+  grid-column:1/-1!important;
+  width:100%!important;
+  min-height:360px!important;
+  background-image:url("../../assets/factory-atlas.webp?v=20261207")!important;
+  background-repeat:no-repeat!important;
+  background-size:200% 400%!important;
+  background-position:calc(var(--atlas-col,0) * 100%) calc(var(--atlas-row,0) * 100%)!important;
+  background-color:#dfe6ed!important;
+  border:1px solid #cbd5df!important;
+}
+.cap-module .cap-gallery .cap-photo.real-photo > img.factory-atlas-tile{
+  display:none!important;
+}
+@media(max-width:600px){
+  .cap-module .cap-gallery .cap-photo.real-photo{min-height:250px!important}
+}
