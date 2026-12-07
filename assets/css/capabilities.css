@@ -3,3 +3,20 @@
 .cap-photo.real-photo{display:block;min-height:320px;grid-column:span 12;background-image:url("../../assets/factory-atlas.webp");background-repeat:no-repeat;background-size:200% 400%;background-position:var(--panel-x) var(--panel-y);border:1px solid #d5dde5;position:relative}
 .cap-photo.real-photo:before,.cap-photo.real-photo:after{display:none}
 @media(max-width:600px){.cap-photo.real-photo{min-height:240px}}
+
+/* Factory image visibility fix: use an absolute Pages asset path and explicit rendering */
+.cap-module .cap-gallery .cap-photo.real-photo{
+  display:block!important;
+  min-height:360px!important;
+  width:100%;
+  grid-column:1 / -1!important;
+  background-image:url('/assets/factory-atlas.webp?v=3')!important;
+  background-repeat:no-repeat!important;
+  background-size:200% 400%!important;
+  background-position:var(--panel-x,0%) var(--panel-y,0%)!important;
+  background-color:#dfe6ed;
+  border:1px solid #cbd5df;
+}
+@media(max-width:600px){
+  .cap-module .cap-gallery .cap-photo.real-photo{min-height:250px!important}
+}
