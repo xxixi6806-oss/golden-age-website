@@ -63,3 +63,34 @@
 .cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:2"]{background-position:100% 66.6667%!important}
 .cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:3"]{background-position:0% 100%!important}
 .cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:3"]{background-position:100% 100%!important}
+
+/* FINAL RENDERING FIX: display the atlas as a 2 x 4 image sprite, not a CSS background */
+.cap-module .cap-gallery .cap-photo.real-photo{
+  display:block!important;
+  position:relative!important;
+  overflow:hidden!important;
+  grid-column:1/-1!important;
+  width:100%!important;
+  min-height:0!important;
+  aspect-ratio:16/9!important;
+  height:auto!important;
+  background:#dfe6ed!important;
+  background-image:none!important;
+  padding:0!important;
+}
+.cap-module .cap-gallery .cap-photo.real-photo > img.factory-atlas-tile{
+  display:block!important;
+  position:absolute!important;
+  max-width:none!important;
+  width:200%!important;
+  height:400%!important;
+  left:calc(var(--atlas-col,0) * -100%)!important;
+  top:calc(var(--atlas-row,0) * -100%)!important;
+  object-fit:fill!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+}
+@media(max-width:600px){
+ .cap-module .cap-gallery .cap-photo.real-photo{aspect-ratio:4/3!important}
+}
