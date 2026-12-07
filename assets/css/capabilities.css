@@ -50,3 +50,16 @@
 @media(max-width:600px){
   .cap-module .cap-gallery .cap-photo.real-photo{min-height:250px!important}
 }
+
+/* Cross-browser explicit crop coordinates for the 2 x 4 factory atlas */
+.cap-module .cap-gallery .cap-photo.real-photo{
+  background-position:0% 0%!important;
+}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:0"]{background-position:0% 0%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:0"]{background-position:100% 0%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:1"]{background-position:0% 33.3333%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:1"]{background-position:100% 33.3333%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:2"]{background-position:0% 66.6667%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:2"]{background-position:100% 66.6667%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:3"]{background-position:0% 100%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:3"]{background-position:100% 100%!important}
