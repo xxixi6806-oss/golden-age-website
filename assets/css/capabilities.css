@@ -136,3 +136,24 @@
  padding:10px 14px;background:rgba(16,31,51,.84);color:#fff;font-size:11px;line-height:1.5
 }
 @media(max-width:600px){.cap-module .cap-gallery .cap-photo.real-photo{aspect-ratio:4/3!important}.cap-module .cap-gallery .cap-photo.real-photo .photo-caption{left:10px;bottom:10px;padding:8px 10px;font-size:10px}}
+
+/* FINAL VERIFIED ATLAS FIX: source is 2 columns x 4 rows (1800 x 2240) */
+.cap-module .cap-gallery .cap-photo.real-photo{
+ display:block!important;position:relative!important;overflow:hidden!important;
+ width:100%!important;min-height:0!important;height:auto!important;aspect-ratio:900/560!important;
+ padding:0!important;grid-column:1/-1!important;border:1px solid #d5dde5!important;
+ background-color:#e8edf2!important;
+ background-image:url("../factory-atlas.jpg?v=20261208-final")!important;
+ background-repeat:no-repeat!important;
+ background-size:200% 400%!important;
+ background-position:calc(var(--atlas-col,0) * 100%) calc(var(--atlas-row,0) * 33.333333%)!important;
+}
+.cap-module .cap-gallery .cap-photo.real-photo:before,.cap-module .cap-gallery .cap-photo.real-photo:after{display:none!important}
+.cap-module .cap-gallery .cap-photo.real-photo .photo-caption{
+ position:absolute;left:18px;bottom:18px;z-index:2;display:inline-block;
+ padding:10px 14px;background:rgba(16,31,51,.88);color:#fff;font-size:11px;line-height:1.5
+}
+@media(max-width:600px){
+ .cap-module .cap-gallery .cap-photo.real-photo{aspect-ratio:4/3!important}
+ .cap-module .cap-gallery .cap-photo.real-photo .photo-caption{left:10px;bottom:10px;padding:8px 10px;font-size:10px}
+}
