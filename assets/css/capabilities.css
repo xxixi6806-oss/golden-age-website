@@ -157,3 +157,14 @@
  .cap-module .cap-gallery .cap-photo.real-photo{aspect-ratio:4/3!important}
  .cap-module .cap-gallery .cap-photo.real-photo .photo-caption{left:10px;bottom:10px;padding:8px 10px;font-size:10px}
 }
+
+/* Explicit, browser-safe tile positions for the 2-column x 4-row factory atlas */
+.cap-module .cap-gallery .cap-photo.real-photo{background-position:0% 0%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:0"]{background-position:0% 0%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:0"]{background-position:100% 0%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:1"]{background-position:0% 33.333333%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:1"]{background-position:100% 33.333333%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:2"]{background-position:0% 66.666667%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:2"]{background-position:100% 66.666667%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:0"][style*="--atlas-row:3"]{background-position:0% 100%!important}
+.cap-module .cap-gallery .cap-photo.real-photo[style*="--atlas-col:1"][style*="--atlas-row:3"]{background-position:100% 100%!important}
