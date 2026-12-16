@@ -1,34 +1,43 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 480" role="img" aria-labelledby="title desc">
-<title id="title">SYNTERIVA premium pharmaceutical vial</title>
-<desc id="desc">A clear pharmaceutical glass vial with a brushed silver crimp cap and deep navy premium label.</desc>
+<title id="title">SYNTERIVA BIOSCIENCES glass vial</title>
+<desc id="desc">Clear pharmaceutical glass vial with a deep navy blue flip-off cap, brushed silver collar and dark navy premium brand label.</desc>
 <defs>
- <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9c9d6" stop-opacity=".65"/><stop offset=".18" stop-color="#fff" stop-opacity=".94"/><stop offset=".52" stop-color="#e7eef4" stop-opacity=".45"/><stop offset=".82" stop-color="#fff" stop-opacity=".92"/><stop offset="1" stop-color="#9aabba" stop-opacity=".72"/></linearGradient>
- <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8fafc"/><stop offset=".18" stop-color="#b6c0ca"/><stop offset=".38" stop-color="#eef2f5"/><stop offset=".62" stop-color="#8f9daa"/><stop offset=".82" stop-color="#e4e9ee"/><stop offset="1" stop-color="#aab5bf"/></linearGradient>
- <linearGradient id="navy" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#203d5d"/><stop offset=".5" stop-color="#10253e"/><stop offset="1" stop-color="#091a2d"/></linearGradient>
- <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8d9ba8"/><stop offset=".45" stop-color="#f8fafc"/><stop offset="1" stop-color="#a4b0bb"/></linearGradient>
- <filter id="shadow" x="-35%" y="-25%" width="170%" height="170%"><feGaussianBlur stdDeviation="11"/></filter>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9eafbd" stop-opacity=".65"/><stop offset=".16" stop-color="#fff" stop-opacity=".98"/><stop offset=".48" stop-color="#eaf1f6" stop-opacity=".38"/><stop offset=".82" stop-color="#fff" stop-opacity=".94"/><stop offset="1" stop-color="#91a2b1" stop-opacity=".7"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8fafc"/><stop offset=".2" stop-color="#aeb9c4"/><stop offset=".42" stop-color="#eef2f5"/><stop offset=".7" stop-color="#8998a6"/><stop offset="1" stop-color="#dce3e9"/></linearGradient>
+ <linearGradient id="bluecap" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#284969"/><stop offset=".48" stop-color="#102b49"/><stop offset="1" stop-color="#071a30"/></linearGradient>
+ <linearGradient id="navylabel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d3b5b"/><stop offset=".48" stop-color="#102740"/><stop offset="1" stop-color="#091a2c"/></linearGradient>
+ <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8998a6"/><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#a1afbb"/></linearGradient>
+ <filter id="shadow" x="-35%" y="-25%" width="170%" height="170%"><feGaussianBlur stdDeviation="10"/></filter>
 </defs>
-<ellipse cx="210" cy="447" rx="112" ry="15" fill="#72869a" opacity=".22" filter="url(#shadow)"/>
-<!-- brushed aluminium flip-off cap -->
-<path d="M151 36 Q151 22 166 22 H254 Q269 22 269 36 V91 H151Z" fill="url(#silver)" stroke="#98a5b1" stroke-width="2"/>
-<path d="M162 29 V84 M173 27 V87 M247 27 V87 M258 29 V84" stroke="#fff" stroke-opacity=".48" stroke-width="2"/>
-<ellipse cx="210" cy="36" rx="59" ry="8" fill="#f8fafc" opacity=".7"/>
-<rect x="163" y="84" width="94" height="22" rx="3" fill="url(#foil)" stroke="#94a1ad"/>
-<rect x="174" y="101" width="72" height="27" rx="4" fill="#d5dde4" stroke="#aab6c1"/>
-<!-- glass shoulder and body -->
-<path d="M166 124 H254 Q266 124 273 140 L294 178 Q301 191 301 211 V406 Q301 431 277 431 H143 Q119 431 119 406 V211 Q119 191 126 178 L147 140 Q154 124 166 124Z" fill="url(#glass)" stroke="#9eafbd" stroke-width="3"/>
-<path d="M132 208 Q132 192 147 192 H273 Q288 192 288 208 V398 Q288 417 269 417 H151 Q132 417 132 398Z" fill="#f7fafc" fill-opacity=".52" stroke="#d7e0e7" stroke-width="1.5"/>
-<path d="M126 211 Q126 198 142 198 H278 Q294 198 294 211 V352 H126Z" fill="url(#navy)"/>
-<path d="M126 211 Q126 198 142 198 H278 Q294 198 294 211" fill="none" stroke="#dbe4ec" stroke-opacity=".75" stroke-width="2"/>
-<path d="M126 352 H294" stroke="#b9c7d2" stroke-width="2"/>
-<path d="M136 218 V344 M284 218 V344" stroke="#fff" stroke-opacity=".09" stroke-width="2"/>
-<text x="210" y="253" text-anchor="middle" fill="#f5f8fb" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">SYNTERIVA</text>
-<text x="210" y="270" text-anchor="middle" fill="#c8d3dd" font-family="Arial,sans-serif" font-size="7.5" letter-spacing="3.1">BIOSCIENCES</text>
-<path d="M164 286 H256" stroke="url(#foil)" stroke-width="1.5"/>
-<text x="210" y="319" text-anchor="middle" fill="#d7e1e9" font-family="Arial,sans-serif" font-size="8" letter-spacing="2">PEPTIDE SERIES</text>
-<path d="M145 367 Q210 380 275 367 V400 Q275 414 260 414 H160 Q145 414 145 400Z" fill="#fff" fill-opacity=".2"/>
-<path d="M132 398 Q210 411 288 398" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="3"/>
-<path d="M132 220 Q128 245 132 274" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>
-<path d="M288 224 Q292 250 288 276" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
-<ellipse cx="210" cy="431" rx="65" ry="5" fill="#8294a4" opacity=".18"/>
+<ellipse cx="210" cy="447" rx="112" ry="15" fill="#72869a" opacity=".2" filter="url(#shadow)"/>
+<!-- deep navy flip-off cap -->
+<path d="M142 39 Q142 20 162 20 H258 Q278 20 278 39 V91 Q278 104 265 104 H155 Q142 104 142 91Z" fill="url(#bluecap)" stroke="#0a2038" stroke-width="2"/>
+<ellipse cx="210" cy="34" rx="65" ry="9" fill="#385775" opacity=".58"/>
+<path d="M151 45 Q210 56 269 45" fill="none" stroke="#68819a" stroke-opacity=".28" stroke-width="2"/>
+<path d="M145 83 Q210 94 275 83" fill="none" stroke="#06172a" stroke-opacity=".55" stroke-width="3"/>
+<!-- brushed aluminium crimp collar -->
+<path d="M158 101 H262 V153 Q262 165 250 165 H170 Q158 165 158 153Z" fill="url(#silver)" stroke="#8795a2" stroke-width="2"/>
+<path d="M170 105 V157 M181 103 V160 M239 103 V160 M250 105 V157" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+<path d="M158 151 H262" stroke="#778896" stroke-opacity=".65" stroke-width="2"/>
+<!-- neck, shoulder and clear glass body -->
+<path d="M174 162 H246 V190 Q246 201 260 212 L282 231 Q300 247 300 270 V405 Q300 432 274 432 H146 Q120 432 120 405 V270 Q120 247 138 231 L160 212 Q174 201 174 190Z" fill="url(#glass)" stroke="#9eafbd" stroke-width="3"/>
+<path d="M179 164 H241 V191 Q241 204 257 216" fill="none" stroke="#fff" stroke-opacity=".82" stroke-width="4"/>
+<path d="M130 268 Q130 247 151 247 H269 Q290 247 290 268 V400 Q290 420 270 420 H150 Q130 420 130 400Z" fill="#f8fbfd" fill-opacity=".26" stroke="#d7e0e7" stroke-width="1.5"/>
+<!-- wrap-around deep navy label -->
+<path d="M123 255 Q123 244 140 244 H280 Q297 244 297 255 V371 H123Z" fill="url(#navylabel)"/>
+<path d="M123 255 Q123 244 140 244 H280 Q297 244 297 255" fill="none" stroke="#dbe4ec" stroke-opacity=".85" stroke-width="2"/>
+<path d="M123 257 H297 M123 367 H297" stroke="url(#foil)" stroke-width="2"/>
+<path d="M133 263 V359 M287 263 V359" stroke="#fff" stroke-opacity=".1" stroke-width="2"/>
+<!-- brand typography -->
+<path d="M195 279 Q210 264 225 279 Q210 276 195 291 Q210 282 225 291" fill="#dbe5ed" opacity=".92"/>
+<text x="210" y="310" text-anchor="middle" fill="#f5f8fb" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">SYNTERIVA</text>
+<text x="210" y="326" text-anchor="middle" fill="#c8d3dd" font-family="Arial,sans-serif" font-size="7.5" letter-spacing="3.1">BIOSCIENCES</text>
+<path d="M163 337 H257" stroke="url(#foil)" stroke-width="1.4"/>
+<text x="210" y="355" text-anchor="middle" fill="#d7e1e9" font-family="Arial,sans-serif" font-size="7" letter-spacing="1.5">PEPTIDE SERIES</text>
+<!-- glass base and highlights -->
+<path d="M130 405 Q210 419 290 405 V407 Q290 427 270 427 H150 Q130 427 130 407Z" fill="#fff" fill-opacity=".23"/>
+<path d="M130 405 Q210 419 290 405" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="3"/>
+<path d="M132 274 Q128 303 132 338" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+<path d="M288 276 Q292 305 288 338" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="210" cy="432" rx="65" ry="5" fill="#8294a4" opacity=".17"/>
 </svg>
